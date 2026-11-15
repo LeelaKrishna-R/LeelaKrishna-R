@@ -1,56 +1,39 @@
 <h1 align="center">Leelakrishna Ravuri</h1>
 
-<p align="center">Systems integration, moving into infrastructure and networking.</p>
+<p align="center">Software developer in Denton, Texas. AI, Discord bots and a homelab.</p>
+
+<p align="center"><a href="https://www.ravuri.dev">ravuri.dev</a> · <a href="https://www.ravuri.dev/resume">resume</a> · <a href="mailto:hello@ravuri.dev">hello@ravuri.dev</a> · <a href="https://www.linkedin.com/in/leelakrishnaravuri/">LinkedIn</a></p>
 
 ---
 
-👋 I run a homelab and spend most of my time keeping real systems alive. When something breaks enough times, I end up building a small tool to deal with it, and that's most of what you'll find here.
+I'm a volunteer developer on [Dexter Copilot](https://www.ravuri.dev/work/copilot), an AI cohost for streamers, and I rewrote the six bots that run Dexter AI's Discord. I've been making Discord bots since 2019. At home I train and run models on my own hardware and keep a two-node Proxmox homelab running, which is where most of the small tools below came from.
 
-I've got a Master's in AI from the University of North Texas and an Electronics and Communication background, and right now I'm going deeper into infrastructure and networking while studying for the CCNA. I lean on the AI side where it genuinely helps, not just to use it. On the side I also do some dev work at [dexterai.org](https://dexterai.org).
+M.S. in Artificial Intelligence from the University of North Texas. Studying for the CCNA. Open to work in infrastructure, networking or developer tooling.
 
-I'd rather show real, tested work than a wall of logos, and I try to be honest about what I'm still figuring out.
+## Tools I've built
 
-## 🛠️ Stuff I've built
+Each one has a recorded run at the top of its README.
 
-**🤖 Friday** · [heyfriday.dev](https://heyfriday.dev)
+| | |
+|---|---|
+| [**net-triage**](https://github.com/LeelaKrishna-R/net-triage) | Reads a router log and tells you what broke, with the lines that prove it. Gets 16 of 16 real Cisco IOS cases right. TypeScript, Claude. |
+| [**lazarus**](https://github.com/LeelaKrishna-R/lazarus) | Restarts services in my homelab when they fall over, using only commands I've allowed. Python, 62 tests. |
+| [**agent-budget**](https://github.com/LeelaKrishna-R/agent-budget) | Stops AI agents from spending too much: counts tokens and dollars, refuses calls past the budget. On npm as `@leelakrishnaravuri/agent-budget`. |
+| [**homelab-audit**](https://github.com/LeelaKrishna-R/homelab-audit) | Finds the usual mistakes in a docker-compose file, like a database open on 0.0.0.0. |
+| [**homelab-harden**](https://github.com/LeelaKrishna-R/homelab-harden) | Checks a Linux server for the usual security holes. Only reads, never changes anything. |
+| [**iris**](https://github.com/LeelaKrishna-R/iris) | A little character on your Mac that talks for your AI agent. |
 
-- Personal AI assistant built as a bunch of small agents that hand work off to each other.
-- Has a self-healing layer that notices when something falls over and brings it back.
-- Runs on my own hardware at home. The code goes public in the next few days.
+## Bigger things
 
-**🌐 [net-triage](https://github.com/LeelaKrishna-R/net-triage)**
+- **Dexter AI bots**: moderation, automod, support, community and music for a 3,500+ member server, on one shared SQLite database. [More](https://www.ravuri.dev/work/dexter)
+- **Shero**: a Discord bot I started in 2021. It's in 13,000+ servers. [sherobot.xyz](https://www.sherobot.xyz)
+- **Friday**: my personal AI. Mail, calendar, bills, the homelab. [More](https://www.ravuri.dev/work/friday)
+- **The homelab**: two small Dell PCs, Proxmox, monitoring, nightly backups and a monthly restore drill. [What runs on it, and what broke](https://www.ravuri.dev/homelab)
 
-- Reads a network log or a device config and tells you what's probably wrong, then points at the exact lines that give it away.
-- Calling an LLM is the easy part. The part I care about is the eval harness that measures how often it's actually right, so it's a real number (6 out of 6 on the cases it ships with) instead of "trust me."
-- TypeScript, 18 tests.
+## What I work with
 
-**♻️ [lazarus](https://github.com/LeelaKrishna-R/lazarus)**
-
-- Self-healing monitor for a homelab. Watches your hosts, shrugs off the random one-off blips, and restarts a downed service over SSH on its own.
-- Built to stay safe: it only runs commands you've whitelisted, backs off after a couple of tries, and has a dry-run mode so you can see exactly what it would do first.
-- Python, one dependency, 42 tests.
-
-**💸 [agent-budget](https://github.com/LeelaKrishna-R/agent-budget)**
-
-- A small npm package I published. Tracks token usage and cost for LLM agents with zero dependencies, so you can set a budget on an agent and actually see what it's spending.
-
-**🎮 Discord bots** built with discord.js, which is where a lot of my hands-on JavaScript comes from.
-
-## 🧰 What I actually work with
-
-- Hands-on with JavaScript, Node, and discord.js.
-- The Linux and Git basics you pick up from running your own boxes.
-- Building projects in Python and TypeScript, still sharpening both.
-- Head-down on networking right now, working toward the CCNA.
-
-## 📊 My GitHub at a glance
+JavaScript, TypeScript, Python, Node.js, discord.js, Next.js · SQLite, PostgreSQL, MongoDB, Redis · Linux, Proxmox, Docker, Caddy, Cloudflare Tunnel, Prometheus, Grafana · LLM agents, evals, the Anthropic SDK, MCP
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LeelaKrishna-R&theme=tokyo-night&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LeelaKrishna-R&theme=tokyo-night&hide_border=true" alt="My GitHub activity over the last month" />
 </p>
-
-## 📫 Reach out
-
-- [LinkedIn](https://www.linkedin.com/in/leelakrishnaravuri/)
-- [Email](mailto:hello@ravuri.dev)
-- [krishnar.xyz](https://krishnar.xyz)
