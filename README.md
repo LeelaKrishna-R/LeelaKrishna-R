@@ -17,7 +17,7 @@ Each one has a recorded run at the top of its README.
 | | |
 |---|---|
 | [**net-triage**](https://github.com/LeelaKrishna-R/net-triage) | Reads a router log and tells you what broke, with the lines that prove it. Gets 16 of 16 real Cisco IOS cases right. TypeScript, Claude. |
-| [**lazarus**](https://github.com/LeelaKrishna-R/lazarus) | Restarts services in my homelab when they fall over, using only commands I've allowed. Python, 62 tests. |
+| [**lazarus**](https://github.com/LeelaKrishna-R/lazarus) | Restarts services in my homelab when they fall over, using only commands I've allowed. Python, 65 tests. |
 | [**agent-budget**](https://github.com/LeelaKrishna-R/agent-budget) | Stops AI agents from spending too much: counts tokens and dollars, refuses calls past the budget. On npm as `@leelakrishnaravuri/agent-budget`. |
 | [**homelab-audit**](https://github.com/LeelaKrishna-R/homelab-audit) | Finds the usual mistakes in a docker-compose file, like a database open on 0.0.0.0. |
 | [**homelab-harden**](https://github.com/LeelaKrishna-R/homelab-harden) | Checks a Linux server for the usual security holes. Only reads, never changes anything. |
